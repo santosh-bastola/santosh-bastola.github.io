@@ -3,13 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Santosh Bastola | Procurement & Inventory Operations </title>
+    <title>Santosh Bastola | Procurement & Inventory Operations</title>
     <link rel="icon" type="image/jpeg" href="./profile.jpg">
-    <meta name="description" content="Santosh Bastola - Procurement, Import & Inventory Operations Lead with over 10 years of experience in manufacturing and supply chain management.">
+    <link rel="canonical" href="https://santosh-bastola.com.np/">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#030712">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Santosh Bastola">
+    <meta property="og:title" content="Santosh Bastola | Procurement & Inventory Operations">
+    <meta property="og:description" content="10+ years in procurement, import and inventory operations. SAP S/4HANA (MM & PP), 100+ local vendors, 50+ international suppliers.">
+    <meta property="og:url" content="https://santosh-bastola.com.np/">
+    <meta property="og:image" content="https://santosh-bastola.com.np/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Santosh Bastola, procurement and inventory operations professional">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Santosh Bastola | Procurement & Inventory Operations">
+    <meta name="twitter:description" content="10+ years in procurement, import and inventory operations. SAP S/4HANA (MM & PP).">
+    <meta name="twitter:image" content="https://santosh-bastola.com.np/og-image.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Santosh Bastola",
+      "url": "https://santosh-bastola.com.np/",
+      "image": "https://santosh-bastola.com.np/profile.jpg",
+      "jobTitle": "Procurement & Inventory Operations",
+      "worksFor": {"@type": "Organization", "name": "Shivam Plastic Industry Limited (Golyan Group)"},
+      "email": "mailto:bastolasantosh1993@outlook.com",
+      "telephone": "+9779852021299",
+      "address": {"@type": "PostalAddress", "addressLocality": "Biratnagar", "addressCountry": "NP"},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Tribhuvan University, Birat Campus"},
+      "knowsAbout": ["Procurement", "Import and LC documentation", "Inventory management", "SAP S/4HANA MM & PP", "Tally Prime"]
+    }
+    </script>
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme');
+                var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta name="description" content="Santosh Bastola - Procurement and Inventory Operations professional with over 10 years of experience in manufacturing and supply chain management.">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
+            --accent: #F59E0B;
             --bg: #030712;
             --card-bg: rgba(13, 19, 34, 0.75);
             --card-border: rgba(255, 179, 0, 0.15);
@@ -27,6 +71,7 @@
         }
 
         [data-theme="light"] {
+            --accent: #B45309;
             --bg: #f1f5f9;
             --card-bg: rgba(255, 255, 255, 0.85);
             --card-border: rgba(217, 119, 6, 0.2);
@@ -108,7 +153,7 @@
 
         .nav-tab-btn:hover, .nav-tab-btn.active {
             background: var(--badge-bg);
-            color: #F59E0B;
+            color: var(--accent);
             border: 1px solid rgba(245, 158, 11, 0.4);
             transform: translateY(-2px);
             box-shadow: 0 4px 12px rgba(245, 158, 11, 0.15);
@@ -129,8 +174,8 @@
         }
 
         .theme-toggle-btn:hover {
-            border-color: #F59E0B;
-            color: #F59E0B;
+            border-color: var(--accent);
+            color: var(--accent);
             transform: translateY(-2px);
         }
 
@@ -185,7 +230,7 @@
         }
 
         .hero-text p {
-            color: #F59E0B;
+            color: var(--accent);
             font-weight: 700;
             font-size: 1.12rem;
             margin-top: 6px;
@@ -196,7 +241,7 @@
         .hero-badge {
             background: var(--badge-bg);
             border: 1px solid rgba(245, 158, 11, 0.3);
-            color: #F59E0B;
+            color: var(--accent);
             padding: 10px 18px;
             border-radius: 14px;
             font-size: 0.88rem;
@@ -249,7 +294,7 @@
             opacity: 1;
         }
 
-        .stat-box h3 {
+        .stat-box .stat-num {
             font-size: 2.3rem;
             font-weight: 800;
             background: var(--gold-text);
@@ -307,7 +352,7 @@
         }
 
         .card-title i {
-            color: #F59E0B;
+            color: var(--accent);
             font-size: 1.2rem;
         }
 
@@ -315,7 +360,7 @@
             color: var(--text-muted);
             font-size: 1rem;
             margin-bottom: 16px;
-            text-align: justify;
+            text-align: left;
             line-height: 1.8;
         }
 
@@ -342,13 +387,13 @@
         }
 
         .role-title { color: var(--text-main); font-weight: 800; font-size: 1.3rem; margin-bottom: 4px; }
-        .institution-name { color: #F59E0B; font-weight: 700; font-size: 1.12rem; }
+        .institution-name { color: var(--accent); font-weight: 700; font-size: 1.12rem; }
         .sub-details { color: var(--text-muted); font-size: 0.9rem; margin-top: 6px; display: flex; align-items: center; gap: 8px; }
 
         .up-arrow-divider {
             text-align: center;
             margin: 25px 0;
-            color: #F59E0B;
+            color: var(--accent);
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -368,7 +413,7 @@
             justify-content: center;
             align-items: center;
             margin: 16px 0;
-            color: #F59E0B;
+            color: var(--accent);
             font-size: 1.4rem;
         }
 
@@ -399,7 +444,7 @@
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
         }
 
-        .step-num { display: inline-block; font-size: 0.75rem; font-weight: 800; color: #F59E0B; text-transform: uppercase; margin-bottom: 8px; letter-spacing: 0.5px; }
+        .step-num { display: inline-block; font-size: 0.75rem; font-weight: 800; color: var(--accent); text-transform: uppercase; margin-bottom: 8px; letter-spacing: 0.5px; }
 
         ul.resp-list {
             list-style: none;
@@ -421,7 +466,7 @@
             content: '▪';
             position: absolute;
             left: 0;
-            color: #F59E0B;
+            color: var(--accent);
             font-size: 1.2rem;
             line-height: 1;
         }
@@ -443,13 +488,13 @@
             border: 1px solid var(--card-border);
         }
         .badge:hover {
-            border-color: #F59E0B;
+            border-color: var(--accent);
             transform: translateY(-2px);
         }
 
         ul.bullets { list-style: none; font-size: 0.92rem; color: var(--text-muted); }
         ul.bullets li { position: relative; padding-left: 22px; margin-bottom: 12px; }
-        ul.bullets li::before { content: '▪'; position: absolute; left: 0; color: #F59E0B; font-size: 1.2rem; }
+        ul.bullets li::before { content: '▪'; position: absolute; left: 0; color: var(--accent); font-size: 1.2rem; }
 
         /* Contact Section */
         .contact-card-section {
@@ -484,11 +529,11 @@
         }
 
         .contact-item:hover { 
-            border-color: #F59E0B; 
+            border-color: var(--accent); 
             transform: translateY(-5px); 
             box-shadow: 0 12px 25px rgba(245, 158, 11, 0.2); 
         }
-        .contact-item i { font-size: 1.9rem; color: #F59E0B; }
+        .contact-item i { font-size: 1.9rem; color: var(--accent); }
         .contact-item.wa i { color: var(--whatsapp); }
 
         .contact-item span.title { font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; letter-spacing: 0.5px; }
@@ -507,6 +552,19 @@
         .contact-item.highlight-cv {
             background: linear-gradient(135deg, rgba(245, 158, 11, 0.15) 0%, var(--bg) 100%);
             border: 2px solid #F59E0B;
+        }
+
+        :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+        .nav-tab-btn[aria-selected="true"] { background: var(--badge-bg); color: var(--accent); border: 1px solid rgba(245, 158, 11, 0.4); }
+        a.contact-item:focus-visible { outline-offset: 2px; }
+        @media (prefers-reduced-motion: reduce) {
+            * { transition: none !important; animation: none !important; }
+        }
+        @media print {
+            body { background: #fff; color: #000; padding: 0; }
+            .top-nav, .theme-toggle-btn { display: none; }
+            .tab-section { display: block !important; }
+            .card, .hero, .stat-box, .step-box, .main-top-box { box-shadow: none; backdrop-filter: none; break-inside: avoid; }
         }
 
         footer { text-align: center; margin-top: 30px; color: var(--text-muted); font-size: 0.88rem; }
@@ -533,26 +591,26 @@
     <div class="container">
         
         <!-- Navigation Bar -->
-        <div class="top-nav">
-            <div class="nav-links">
-                <button class="nav-tab-btn active" onclick="showTab('about', this)"><i class="fa-solid fa-user-tie"></i> Executive Profile</button>
-                <button class="nav-tab-btn" onclick="showTab('experience', this)"><i class="fa-solid fa-briefcase"></i> Experience</button>
-                <button class="nav-tab-btn" onclick="showTab('education', this)"><i class="fa-solid fa-graduation-cap"></i> Education</button>
-                <button class="nav-tab-btn" onclick="showTab('skills', this)"><i class="fa-solid fa-gears"></i> Core Competencies</button>
-                <button class="nav-tab-btn" onclick="showTab('contact-tab', this)"><i class="fa-solid fa-address-book"></i> Connect & CV</button>
+        <nav class="top-nav" aria-label="Main">
+            <div class="nav-links" role="tablist" aria-label="Portfolio sections">
+                <button class="nav-tab-btn active" role="tab" id="tab-about" data-tab="about" aria-controls="about" type="button"><i class="fa-solid fa-user-tie"></i> About</button>
+                <button class="nav-tab-btn" role="tab" id="tab-experience" data-tab="experience" aria-controls="experience" type="button"><i class="fa-solid fa-briefcase"></i> Experience</button>
+                <button class="nav-tab-btn" role="tab" id="tab-education" data-tab="education" aria-controls="education" type="button"><i class="fa-solid fa-graduation-cap"></i> Education</button>
+                <button class="nav-tab-btn" role="tab" id="tab-skills" data-tab="skills" aria-controls="skills" type="button"><i class="fa-solid fa-gears"></i> Skills</button>
+                <button class="nav-tab-btn" role="tab" id="tab-contact-tab" data-tab="contact-tab" aria-controls="contact-tab" type="button"><i class="fa-solid fa-address-book"></i> Contact & CV</button>
             </div>
 
-            <button class="theme-toggle-btn" id="themeToggleBtn">
-                <i class="fa-solid fa-moon" id="themeIcon"></i>
-                <span id="themeText">Polar Light</span>
+            <button class="theme-toggle-btn" id="themeToggleBtn" type="button" aria-label="Switch colour theme">
+                <i class="fa-solid fa-moon" id="themeIcon" aria-hidden="true"></i>
+                <span id="themeText">Light mode</span>
             </button>
-        </div>
+        </nav>
 
         <!-- Header / Hero Section -->
         <div class="hero">
             <div class="hero-left">
                 <div class="profile-img-wrap">
-                    <img src="profile.jpg" alt="Santosh Bastola">
+                    <img src="profile.jpg" alt="Portrait of Santosh Bastola, procurement and inventory operations professional" width="135" height="135" decoding="async" fetchpriority="high">
                 </div>
                 <div class="hero-text">
                     <h1>SANTOSH BASTOLA</h1>
@@ -561,7 +619,7 @@
             </div>
             <div class="hero-right">
                 <div class="hero-badge">
-                    <i class="fa-solid fa-shield-halved"></i> 10+ Years Corporate Experience
+                    <i class="fa-solid fa-shield-halved"></i> 10+ Years Experience
                 </div>
             </div>
         </div>
@@ -569,22 +627,22 @@
         <!-- Key Metrics Cards -->
         <div class="stats-container">
             <div class="stat-box">
-                <h3 class="counter">10+</h3>
+                <p class="stat-num">10+</p>
                 <p class="stat-title">Years Experience</p>
                 <p class="stat-sub">Manufacturing & Trading Industry</p>
             </div>
             <div class="stat-box">
-                <h3 class="counter">100+</h3>
+                <p class="stat-num">100+</p>
                 <p class="stat-title">Local Vendors Managed</p>
-                <p class="stat-sub">Turnover: NPR 80–90 Lakhs/Yr</p>
+                <p class="stat-sub">Turnover: NPR 8 to 9 million a year</p>
             </div>
             <div class="stat-box">
-                <h3 class="counter">50+</h3>
-                <p class="stat-title">Foreign Suppliers Handled</p>
-                <p class="stat-sub">Turnover: $40K–$50K/Yr</p>
+                <p class="stat-num">50+</p>
+                <p class="stat-title">International Suppliers Handled</p>
+                <p class="stat-sub">Turnover: USD 40,000 to 50,000 a year</p>
             </div>
             <div class="stat-box">
-                <h3>ERP</h3>
+                <p class="stat-num">ERP</p>
 <p class="stat-title">Inventory Management</p>
 <p class="stat-sub">Physical & System Reconciliation</p>
             </div>
@@ -593,12 +651,12 @@
         <!-- TAB 1: EXECUTIVE PROFILE / ABOUT -->
         <div id="about" class="tab-section active">
             <div class="card">
-                <div class="card-title"><i class="fa-solid fa-user-tie"></i> Executive Professional Summary</div>
+                <div class="card-title"><i class="fa-solid fa-user-tie"></i> About me</div>
                 <p class="summary-p">
-    Procurement & Inventory Operations professional with over 10 years of experience across manufacturing, trading, and supply chain operations. Experienced in local and international procurement, import documentation, inventory control, vendor coordination, warehouse operations, and cross-functional coordination.
+    I work in procurement and inventory operations and have more than 10 years of experience in manufacturing, trading and supply chain. My work covers local and international purchasing, import documents and Letter of Credit (LC) processing, inventory control, vendor follow-up and warehouse operations.
 </p>
                 <p class="summary-p">
-                    Experienced in using SAP S/4HANA (MM & PP Modules) at an Advanced User level, along with Tally Prime, Tally ERP, and Power Brain ERP. Skilled in PR, PO, GRN, inventory management, MRP, production order processing, and operational reporting.
+                    I use SAP S/4HANA (MM and PP) daily, and I have also worked with Tally Prime, Tally ERP and Power Brain ERP. In SAP I handle purchase requisitions, purchase orders, goods receipts, stock, MRP and production orders, and I prepare the regular reports.
                 </p>
             </div>
         </div>
@@ -606,40 +664,41 @@
         <!-- TAB 2: EXPERIENCE -->
         <div id="experience" class="tab-section">
             <div class="card">
-                <div class="card-title"><i class="fa-solid fa-arrow-trend-up"></i> Career Progression & Leadership Journey</div>
+                <div class="card-title"><i class="fa-solid fa-arrow-trend-up"></i> Work Experience</div>
                 
                 <!-- 1. MAIN CURRENT ROLE BOX -->
                 <div class="main-top-box">
-                    <span class="top-badge"><i class="fa-solid fa-crown"></i> Current Leadership Role (Dec 2023 – Present)</span>
-                    <h3 class="role-title">Procurement & Inventory Operations </h3>
-                    <p class="institution-name">Golyan Group - Shivam Plastic Industry Limited</p>
-                    <p class="sub-details"><i class="fa-regular fa-calendar"></i> Dec 2023 – Present | Biratnagar, Nepal</p>
+                    <span class="top-badge"><i class="fa-solid fa-crown"></i> Current Role (Dec 2023 to Present)</span>
+                    <h3 class="role-title">Procurement & Inventory Operations</h3>
+                    <p class="institution-name">Shivam Plastic Industry Limited (Golyan Group)</p>
+                    <p class="sub-details"><i class="fa-regular fa-calendar"></i> Dec 2023 to Present, Biratnagar, Nepal</p>
                     
                     <ul class="resp-list">
-                        <li><strong>Inventory Management & Reconciliation:</strong> Monitoring physical stock against ERP records, identifying discrepancies, and supporting accurate inventory control through regular verification.</li>
-                        <li><strong>Unit Store & Spares Management:</strong> Overseeing Tarpaulin production unit inventory flow, raw material stock, and store spare parts consumption schedules.</li>
-                        <li><strong>ERP Operations:</strong> Handling Purchase Requisitions (PR), Purchase Orders (PO), Goods Receipt (GRN), inventory transactions, MRP activities, production orders, and operational reports using SAP S/4HANA MM & PP Modules.</li>
-                        <li><strong>Reporting & Coordination:</strong> Preparing inventory and operational reports using Microsoft Excel and Microsoft 365 tools, coordinating with procurement, production and sales departments.</li>
-       <li><strong>Executive Reporting & Analytics:</strong> Preparing Inventory, Procurement and Operational performance reports for the CFO using Microsoft Excel and Microsoft 365 tools, supporting management review, financial visibility, and informed decision-making.</li>
+                        <li><strong>Inventory Management & Reconciliation:</strong> Checking physical stock against ERP records, finding differences and correcting them through regular counts, keeping stock accuracy at 95 to 97%.</li>
+                        <li><strong>General Store & Spares Management:</strong> Looking after stock in the general store and spare parts, and tracking raw material and spare parts consumption.</li>
+                        <li><strong>ERP Operations:</strong> Handling PR (Purchase Requisition), PO (Purchase Order), GRN (Goods Received Notes), stock transactions, general & spare parts landed cost analysis, MRP runs and production orders in SAP S/4HANA (MM and PP), and generating reports.</li>
+                        <li><strong>Cross-Department Coordination:</strong> Working with a team of 4 and with the procurement, production and sales teams so that material, stock records and production plans match.</li>
+                        <li><strong>Reporting to CFO & GMO:</strong> Preparing inventory, procurement and operations reports in Excel for the CFO, GMO and management review.</li>
+                    </ul>
                 </div>
 
                 <!-- ARROW DIVIDER -->
                 <div class="up-arrow-divider">
-                    <i class="fa-solid fa-circle-arrow-down" style="font-size: 1.6rem; color: #F59E0B;"></i>
-                    <span>Prior Leadership Positions</span>
+                    <i class="fa-solid fa-circle-arrow-down" style="font-size: 1.6rem; color: var(--accent);"></i>
+                    <span>Previous Roles</span>
                 </div>
 
                 <!-- 2. PREVIOUS ROLES VERTICAL STACK -->
                 <div class="flow-vertical-stack">
                     <div class="step-box">
-                        <span class="step-num">Step 3 (2022 - 2023)</span>
+                        <span class="step-num">2022 to 2023</span>
                         <h4 style="font-size: 1.08rem; color: var(--text-main); font-weight: 800;">Materials & Supply Chain Head</h4>
-                        <p style="color: #F59E0B; font-weight: 700; font-size: 0.92rem;">Maa Jagadamba Plasto Udyog</p>
+                        <p style="color: var(--accent); font-weight: 700; font-size: 0.92rem;">Maa Jagadamba Plasto Udyog & Metal Industries Pvt. Ltd., Dhalkebar, Nepal</p>
                         
                         <ul class="resp-list">
-                            <li>Directed comprehensive inventory control frameworks, material movement pipelines, and production entries using Power Brain ERP.</li>
-                            <li>Supervised vendor contract negotiations, international shipping documents, and trade finance/LC processes.</li>
-                            <li>Formulated analytical supply chain reports and strategic updates directly for board directors.</li>
+                            <li>Set up inventory control and tracked material movement and production entries in Power Brain ERP.</li>
+                            <li>Handled vendor negotiations, import shipping documents and LC processes.</li>
+                            <li>Prepared daily and weekly operations reports for the directors.</li>
                         </ul>
                     </div>
 
@@ -648,14 +707,15 @@
                     </div>
 
                     <div class="step-box">
-                        <span class="step-num">Step 2 (2015 - 2022)</span>
-                        <h4 style="font-size: 1.08rem; color: var(--text-main); font-weight: 800;">Supply Chain & Procurement Lead</h4>
-                        <p style="color: #F59E0B; font-weight: 700; font-size: 0.92rem;">Shivam Footwears Pvt. Ltd.</p>
+                        <span class="step-num">2015 to 2022</span>
+                        <h4 style="font-size: 1.08rem; color: var(--text-main); font-weight: 800;">Supply Chain & Procurement</h4>
+                        <p style="color: var(--accent); font-weight: 700; font-size: 0.92rem;">Shivam Footwears Pvt. Ltd. (Shivam Organization), Biratnagar, Nepal</p>
                         
                         <ul class="resp-list">
-                            <li>Managed end-to-end procurement operations partnering with 100+ local vendors and 50+ foreign suppliers.</li>
-                            <li>Handled complex import logistics, LC/RTGS processing, customs clearance, and freight forwarding channels.</li>
-                            <li>Oversaw warehouse facilities, raw material safety buffers, and finished goods inventory deployment.</li>
+                            <li>Ran procurement from order to delivery with 100+ local vendors and 50+ international suppliers.</li>
+                            <li>Handled imports: LC and bank (RTGS) payments, customs clearance and freight forwarding.</li>
+                            <li>Looked after the warehouse, raw material safety stock and finished goods stock.</li>
+                            <li>Reported stock status and supply chain updates directly to the Managing Director.</li>
                         </ul>
                     </div>
 
@@ -664,13 +724,14 @@
                     </div>
 
                     <div class="step-box">
-                        <span class="step-num">Step 1 (2012 - 2015)</span>
+                        <span class="step-num">2012 to 2015</span>
                         <h4 style="font-size: 1.08rem; color: var(--text-main); font-weight: 800;">Operations & Accounts Assistant</h4>
-                        <p style="color: #F59E0B; font-weight: 700; font-size: 0.92rem;">New GS Mobile Palace</p>
+                        <p style="color: var(--accent); font-weight: 700; font-size: 0.92rem;">New GS Mobile Palace, Biratnagar, Nepal</p>
                         
                         <ul class="resp-list">
-                            <li>Executed day-to-day point-of-sale store operations, financial bookkeeping, and VAT documentation.</li>
-                            <li>Maintained vendor ledgers, transaction postings, and financial reporting logs in Tally accounting software.</li>
+                            <li>Ran daily store sales, bookkeeping and VAT records.</li>
+                            <li>Kept vendor ledgers and posted entries in Tally.</li>
+                            <li>Handled local payment collection, customer records and bank deposits.</li>
                         </ul>
                     </div>
                 </div>
@@ -681,31 +742,31 @@
         <!-- TAB 3: EDUCATION -->
         <div id="education" class="tab-section">
             <div class="card">
-                <div class="card-title"><i class="fa-solid fa-graduation-cap"></i> Academic Foundations & Qualifications</div>
+                <div class="card-title"><i class="fa-solid fa-graduation-cap"></i> Education</div>
                 
                 <div class="edu-two-col-grid">
                     <div class="step-box">
                         <span class="step-num">Secondary Level</span>
                         <h4 style="font-size: 1.08rem; color: var(--text-main); font-weight: 800;">School Leaving Certificate (SLC)</h4>
-                        <p style="color: #F59E0B; font-weight: 700; font-size: 0.92rem;">Saraswati Higher Sec. School</p>
+                        <p style="color: var(--accent); font-weight: 700; font-size: 0.92rem;">Saraswati Higher Secondary School</p>
                         <span class="sub-details" style="font-size: 0.82rem; margin-top: 6px;"><i class="fa-solid fa-location-dot"></i> Nepal Board</span>
                     </div>
 
                     <div class="step-box">
                         <span class="step-num">Higher Secondary</span>
                         <h4 style="font-size: 1.08rem; color: var(--text-main); font-weight: 800;">10+2 in Management</h4>
-                        <p style="color: #F59E0B; font-weight: 700; font-size: 0.92rem;">City Higher Sec. School</p>
+                        <p style="color: var(--accent); font-weight: 700; font-size: 0.92rem;">City Higher Secondary School</p>
                         <span class="sub-details" style="font-size: 0.82rem; margin-top: 6px;"><i class="fa-solid fa-location-dot"></i> HSEB Board</span>
                     </div>
                 </div>
 
                 <div class="up-arrow-divider">
-                    <i class="fa-solid fa-circle-arrow-down" style="font-size: 1.6rem; color: #F59E0B;"></i>
-                    <span>University Graduation Path</span>
+                    <i class="fa-solid fa-circle-arrow-down" style="font-size: 1.6rem; color: var(--accent);"></i>
+                    <span>University</span>
                 </div>
 
                 <div class="main-top-box">
-                    <span class="top-badge"><i class="fa-solid fa-award"></i> Highest Academic Degree</span>
+                    <span class="top-badge"><i class="fa-solid fa-award"></i> Highest Degree</span>
                     <h3 class="role-title">Bachelor of Business Studies (BBS)</h3>
                     <p class="institution-name">Tribhuvan University (TU)</p>
                     <p class="sub-details"><i class="fa-solid fa-university"></i> Birat Campus, Biratnagar, Nepal</p>
@@ -720,11 +781,11 @@
                     <div class="card-title"><i class="fa-solid fa-laptop-code"></i> Enterprise Systems & Tools</div>
                     
                     <div style="margin-bottom: 22px;">
-                        <h4 style="font-size: 0.9rem; color: #F59E0B; margin-bottom: 12px; font-weight: 700;">
+                        <h4 style="font-size: 0.9rem; color: var(--accent); margin-bottom: 12px; font-weight: 700;">
                             <i class="fa-solid fa-database"></i> ERP Platforms & Financial Systems
                         </h4>
                         <div class="badge-group">
-                            <span class="badge">SAP S/4HANA – Advanced User (MM & PP Modules)</span>
+                            <span class="badge">SAP S/4HANA (MM & PP Advanced User)</span>
                             <span class="badge">Tally Prime</span>
                             <span class="badge">Tally ERP</span>
                             <span class="badge">Power Brain ERP</span>
@@ -732,7 +793,7 @@
                     </div>
 
                     <div>
-                        <h4 style="font-size: 0.9rem; color: #F59E0B; margin-bottom: 12px; font-weight: 700;">
+                        <h4 style="font-size: 0.9rem; color: var(--accent); margin-bottom: 12px; font-weight: 700;">
                             <i class="fa-solid fa-chart-line"></i> Cloud Collaboration & Analytics
                         </h4>
                         <div class="badge-group">
@@ -747,17 +808,20 @@
                 <div class="card">
                     <div class="card-title"><i class="fa-solid fa-certificate"></i> Domain Expertise & Certifications</div>
                     <div class="badge-group" style="margin-bottom: 20px;">
-                        <span class="badge">Strategic Procurement</span>
+                        <span class="badge">Procurement</span>
                         <span class="badge">Import & LC Documentation</span>
                         <span class="badge">Customs Clearance</span>
                         <span class="badge">Vendor Relationship</span>
-                        <span class="badge">Cross-Department Leadership</span>
+                        <span class="badge">Cross-Department Coordination</span>
                     </div>
-                    <h4 style="font-size: 0.9rem; color: #F59E0B; margin-bottom: 12px; font-weight: 700;">Professional Certifications</h4>
+                    <h4 style="font-size: 0.9rem; color: var(--accent); margin-bottom: 12px; font-weight: 700;">Professional Certifications</h4>
                     <ul class="bullets">
-                        <li>AI for Professionals (96 Hours Intensive)</li>
-                        <li>Diploma in Accounting (6 Months Professional Course)</li>
-                        <li>Basic Computer Application & Office Automation</li>
+                        <li>AI for Professionals (96 hours): Adarsha Secondary School with CAN Federation Morang and ENSSURE-II (Jun 2026)</li>
+                        <li>Diploma in Accounting (6 months): CIT Education, Biratnagar, Nepal (Mar 2015)</li>
+                    </ul>
+                    <h4 style="font-size: 0.9rem; color: var(--accent); margin: 18px 0 12px; font-weight: 700;">Languages</h4>
+                    <ul class="bullets">
+                        <li>Nepali (native), English (professional), Hindi (fluent)</li>
                     </ul>
                 </div>
             </div>
@@ -767,26 +831,26 @@
         <div id="contact-tab" class="tab-section">
             <div class="contact-card-section" id="contact">
                 <div class="card-title" style="justify-content: center; font-size: 1.4rem;">
-                    <i class="fa-solid fa-address-card"></i> Professional Inquiries & Connections
+                    <i class="fa-solid fa-address-card"></i> Get in Touch
                 </div>
                 <p style="color: var(--text-muted); max-width: 650px; margin: 0 auto; font-size: 0.98rem;">
-                    Open to leadership opportunities in supply chain management, procurement operations, and enterprise logistics. Download my official CV or get in touch directly.
+                    I am looking for senior roles in supply chain, procurement and logistics, and I am open to relocation. You can download my CV or contact me directly.
                 </p>
 
                 <div class="contact-grid">
                     <a href="Santosh-Bastola-CV.pdf" download="Santosh_Bastola_CV.pdf" class="contact-item highlight-cv">
-                        <i class="fa-solid fa-file-arrow-down" style="color: #F59E0B;"></i>
+                        <i class="fa-solid fa-file-arrow-down" style="color: var(--accent);"></i>
                         <span class="title">Curriculum Vitae</span>
                         <span class="value">Download CV (PDF)</span>
                     </a>
 
-                    <a href="https://wa.me/9779852021299?text=Hello%20Santosh,%20I%20reviewed%20your%20executive%20portfolio" target="_blank" class="contact-item wa">
+                    <a href="https://wa.me/9779852021299?text=Hello%20Santosh%2C%20I%20reviewed%20your%20executive%20portfolio" target="_blank" rel="noopener noreferrer" class="contact-item wa">
                         <i class="fa-brands fa-whatsapp"></i>
                         <span class="title">WhatsApp Direct</span>
                         <span class="value">+977 9852021299</span>
                     </a>
 
-                    <a href="tel:9852021299" class="contact-item">
+                    <a href="tel:+9779852021299" class="contact-item">
                         <i class="fa-solid fa-phone"></i>
                         <span class="title">Direct Mobile</span>
                         <span class="value">+977 9852021299</span>
@@ -801,12 +865,12 @@
                     <div class="contact-item">
                         <i class="fa-solid fa-location-dot"></i>
                         <span class="title">Location</span>
-                        <span class="value">Biratnagar, Nepal</span>
+                        <span class="value">Biratnagar, Nepal (open to relocation)</span>
                     </div>
 
                     <div class="contact-item">
                         <i class="fa-solid fa-id-card"></i>
-                        <span class="title">Driving License</span>
+                        <span class="title">Driving Licence</span>
                         <span class="value">Category A & B</span>
                     </div>
                 </div>
@@ -814,41 +878,61 @@
         </div>
 
         <footer>
-            <p>© 2026 Santosh Bastola. All rights reserved. Designed for Corporate Excellence.</p>
+            <p>© 2026 Santosh Bastola, Biratnagar, Nepal</p>
         </footer>
 
     </div>
 
     <script>
-        // Tab Switcher Function
-        function showTab(tabId, btnElement) {
-            const sections = document.querySelectorAll('.tab-section');
-            sections.forEach(sec => sec.classList.remove('active'));
+        // Tabs (accessible, deep-linkable via #experience etc.)
+        const tabBtns = Array.from(document.querySelectorAll('.nav-tab-btn'));
+        const panels = Array.from(document.querySelectorAll('.tab-section'));
+        panels.forEach(p => { p.setAttribute('role', 'tabpanel'); p.setAttribute('aria-labelledby', 'tab-' + p.id); });
 
-            const navBtns = document.querySelectorAll('.nav-tab-btn');
-            navBtns.forEach(btn => btn.classList.remove('active'));
-
-            document.getElementById(tabId).classList.add('active');
-            btnElement.classList.add('active');
+        function showTab(tabId, updateHash) {
+            if (!document.getElementById(tabId)) tabId = 'about';
+            panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+            tabBtns.forEach(b => {
+                const on = b.dataset.tab === tabId;
+                b.classList.toggle('active', on);
+                b.setAttribute('aria-selected', on ? 'true' : 'false');
+                b.tabIndex = on ? 0 : -1;
+            });
+            if (updateHash) history.replaceState(null, '', '#' + tabId);
         }
 
-        // Theme Switcher Logic (Midnight Dark & Polar Light)
+        tabBtns.forEach((b, i) => {
+            b.addEventListener('click', () => showTab(b.dataset.tab, true));
+            b.addEventListener('keydown', e => {
+                let n = null;
+                if (e.key === 'ArrowRight') n = (i + 1) % tabBtns.length;
+                if (e.key === 'ArrowLeft') n = (i - 1 + tabBtns.length) % tabBtns.length;
+                if (n !== null) { e.preventDefault(); tabBtns[n].focus(); showTab(tabBtns[n].dataset.tab, true); }
+            });
+        });
+        showTab(location.hash.slice(1) || 'about', false);
+        window.addEventListener('hashchange', () => showTab(location.hash.slice(1) || 'about', false));
+
+        // Theme switcher (remembers choice)
         const themeToggleBtn = document.getElementById('themeToggleBtn');
         const themeIcon = document.getElementById('themeIcon');
         const themeText = document.getElementById('themeText');
         const htmlElement = document.documentElement;
 
+        function applyTheme(theme) {
+            htmlElement.setAttribute('data-theme', theme);
+            const dark = theme === 'dark';
+            themeIcon.className = dark ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
+            themeText.textContent = dark ? 'Light mode' : 'Dark mode';
+            const meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', dark ? '#030712' : '#f1f5f9');
+        }
+        applyTheme(htmlElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
+
         themeToggleBtn.addEventListener('click', () => {
-            const currentTheme = htmlElement.getAttribute('data-theme');
-            if (currentTheme === 'dark') {
-                htmlElement.setAttribute('data-theme', 'light');
-                themeIcon.className = 'fa-solid fa-sun';
-                themeText.textContent = 'Midnight Dark';
-            } else {
-                htmlElement.setAttribute('data-theme', 'dark');
-                themeIcon.className = 'fa-solid fa-moon';
-                themeText.textContent = 'Polar Light';
-            }
+            const next = htmlElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            applyTheme(next);
+            try { localStorage.setItem('theme', next); } catch (e) {}
         });
     </script>
 </body>
